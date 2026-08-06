@@ -41,3 +41,17 @@ To run the social network analysis (YouTube):
 
 To run the academic collaboration analysis (DBLP):
 `python influencer_matrix_dblp.py`
+
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.21816650.svg)](https://doi.org/10.5281/zenodo.21816650)
+
+***
+
+####  How to Cite
+If you utilize this codebase, the Influencer Matrix framework, or the IC diffusion simulation pipelines in your own research, please cite both the software release and the accompanying manuscript.
+
+**To cite this software (APA Format):**
+> Sanchita Ghosh. (2026). *PsngP01/Density_Dominance_Paradigm_YT_DBLP: Algorithmic Contagion and Structural Archetypes: Overcoming Weak Tie Limitations* (Version v1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.21816650
+
+**To cite the theoretical manuscript:**
+> Ghosh, S., & Banerjee, A. (2026). *The Density-Dominance Paradigm: Re-evaluating Weak Ties and Structural Archetypes in Massive Human-Driven Networks*. [Manuscript submitted for publication]. Department of Mathematics, Indian Institute of Technology Kharagpur.
